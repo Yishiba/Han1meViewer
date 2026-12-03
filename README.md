@@ -1,29 +1,26 @@
-# 🔞 仅供成年用户试用
-
-目前处于小规模测试阶段，请勿在不允许讨论成人工具的社区刷屏、搬运露骨素材或冒充内容网站官方。本仓库只分发应用代码和安装包，不分发视频。
-
 # Han1meClient
 
-🔞 R18 警告：未满 18 岁禁止下载和使用。
+> 🔞 仅供 18 岁及以上用户下载和使用 · For adults 18 and older.
 
-Han1meClient 是用于浏览、搜索、播放和整理 Hanime1 网站内容的非官方 Android 客户端，与网站运营方无隶属关系。桌面名称体现站点关联，默认图标采用项目维护者提供的角色插画；仓库名及旧数据目录仍保留 Han1meViewer，以兼容既有文件和迁移资料。项目使用 Kotlin、Jetpack Compose、Navigation Compose、ViewModel、StateFlow、Retrofit、Jsoup、Room、WorkManager 与 Media3/JZVD/MPV，支持视频浏览、搜索、播放、下载管理、翻译、备份和同步。
+**用中文搜日文。** Han1meClient 是用于浏览、搜索、播放和整理 Hanime1 网站内容的非官方 Android 客户端。输入中文关键词，查看或编辑日文译词后再搜索。应用还支持端侧标题翻译、下载管理和备份。
 
-本分支由 GitHub 用户 Yishiba 维护；维护者的[爱发电主页](https://afdian.com/a/chuishui)已公开，欢迎关注项目进展。本仓库可用于核对该主页的创作者身份。目前 App 尚无付款入口，Pro 权益也未启用。
+**Find Japanese titles with Chinese search terms.** Han1meClient is an unofficial Android client for Hanime1. Enter a Chinese keyword, review or edit the Japanese translation, and search. The app also supports on-device title translation, download management, and backups.
 
-![Han1meClient 图标](docs/brand/han1me-client-icon.jpg)
+## 下载与安装 / Download
 
-![搜索与翻译功能示意](docs/release-preview.svg)
+[**下载 APK / Download APK**](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/Han1meClient-v0.26.0-release%2B26120303.apk) · [**通过 Komi Store 安装 / Install with Komi Store**](https://komistore.app/app/?repo=Yishiba%2FHan1meViewer)
 
-## 下载与安装
+Android 8.1+ · ARM64 · `0.26.0-release+26120303` · [最新发布 / Latest release](https://github.com/Yishiba/Han1meViewer/releases/latest) · [SHA256SUMS](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/SHA256SUMS)
 
-本应用没有官方网站。正式版通过本仓库的 [GitHub Releases](https://github.com/Yishiba/Han1meViewer/releases/latest) 分发和更新，适用于 Android 8.1 及以上的 ARM64 设备。
+在 Android 上点击 **Open in Komi Store**，进入仓库详情后选择 **Install latest**。
 
-- [下载 APK（0.26.0-release+26120303）](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/Han1meClient-v0.26.0-release%2B26120303.apk) · [SHA256SUMS](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/SHA256SUMS)
-- [在 Komi Store 中安装](https://komistore.app/app/?repo=Yishiba%2FHan1meViewer)。在 Android 上点击 **Open in Komi Store**，进入仓库详情后选择 **Install latest**。
+On Android, tap **Open in Komi Store**, then **Install latest**.
 
-同一 UTC 小时内连续构建正式版时，设置 `HA1_VERSION_CODE` 为高于已安装版本的八位数字；构建脚本会验证签名与包名。
+![Han1meClient 中文关键词转为可编辑日文译词的示意图](docs/release-preview.svg)
 
 ### 首批试用重点
+
+目前处于小规模测试阶段，请勿在不允许讨论成人工具的社区刷屏、搬运露骨素材或冒充内容网站官方。本仓库只分发应用代码和安装包，不分发视频。
 
 首次安装同意使用须知后会出现三页使用引导；之后可从“设置 → 使用引导”重新查看。引导中的 Pro 为未来规划，目前没有付款入口或付费限制。
 
@@ -32,6 +29,16 @@ Han1meClient 是用于浏览、搜索、播放和整理 Hanime1 网站内容的�
 3. 试用下载管理、智能合集、备份或 WebDAV 同步；当前不设付费限制。
 
 遇到问题请到[本仓库 Issues](https://github.com/Yishiba/Han1meViewer/issues)反馈；使用建议可到[Discussions](https://github.com/Yishiba/Han1meViewer/discussions)。反馈时请勿上传私密数据、账号 Cookie 或露骨截图。
+
+## 关于项目
+
+<img src="docs/brand/han1me-client-icon.jpg" width="128" alt="Han1meClient 图标">
+
+本应用与网站运营方无隶属关系。桌面名称体现站点关联，默认图标采用项目维护者提供的角色插画；仓库名及旧数据目录仍保留 Han1meViewer，以兼容既有文件和迁移资料。项目使用 Kotlin、Jetpack Compose、Navigation Compose、ViewModel、StateFlow、Retrofit、Jsoup、Room、WorkManager 与 Media3/JZVD/MPV，支持视频浏览、搜索、播放、下载管理、翻译、备份和同步。
+
+本分支由 GitHub 用户 Yishiba 维护；维护者的[爱发电主页](https://afdian.com/a/chuishui)已公开，欢迎关注项目进展。本仓库可用于核对该主页的创作者身份。目前 App 尚无付款入口，Pro 权益也未启用。
+
+本应用没有官方网站。正式版通过本仓库的 GitHub Releases 分发和更新。
 
 ## 📜 项目来源与许可
 
@@ -344,6 +351,8 @@ DownloadScreen -> DownloadViewModel -> HanimeDownloadManagerV2 -> WorkManager Wo
 ```
 
 🔏 独立包名为 `io.github.yishiba.han1meviewer`（Debug 追加 `.debug`）。本机签名脚本为 `bash scripts/build-release-local.sh`；Android 8.1+ 均只使用自有正式证书。新包可与旧 `com.yenaly.han1meviewer` 并存，系统不会自动迁移数据；先在旧包导出备份，再到新包恢复，视频文件和登录 Cookie 需单独处理。签名私钥只在本机及个人加密备份中，密码存于钥匙串或跨设备密码管理器。
+
+同一 UTC 小时内连续构建正式版时，设置 `HA1_VERSION_CODE` 为高于已安装版本的八位数字；构建脚本会验证签名与包名。
 
 🔑 应用通过 GitHub 公共 Release API 检查更新，构建和安装包不需要 GitHub API Token。CI 构建产物不再提供应用内更新；同一包名的后续覆盖安装须保持签名和更高的 `versionCode`。旧包名的发行候选版仍是未公开草稿，不作为新包的更新源。
 
