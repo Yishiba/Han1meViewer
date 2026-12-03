@@ -14,7 +14,12 @@ Han1meClient 是用于浏览、搜索、播放和整理 Hanime1 网站内容的�
 
 ![搜索与翻译功能示意](docs/release-preview.svg)
 
-本应用没有官方网站。正式版本通过[本仓库的 GitHub Releases](https://github.com/Yishiba/Han1meViewer/releases)分发和更新；首个自有 Release 尚未发布，页面为空时请勿从其他仓库下载安装包。
+## 下载与安装
+
+本应用没有官方网站。正式版通过本仓库的 [GitHub Releases](https://github.com/Yishiba/Han1meViewer/releases/latest) 分发和更新，适用于 Android 8.1 及以上的 ARM64 设备。
+
+- [下载 APK（0.26.0-release+26120303）](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/Han1meClient-v0.26.0-release%2B26120303.apk) · [SHA256SUMS](https://github.com/Yishiba/Han1meViewer/releases/download/v0.26.0-release%2B26120303/SHA256SUMS)
+- [在 Komi Store 中安装](https://komistore.app/app/?repo=Yishiba%2FHan1meViewer)。在 Android 上点击 **Open in Komi Store**，进入仓库详情后选择 **Install latest**。
 
 同一 UTC 小时内连续构建正式版时，设置 `HA1_VERSION_CODE` 为高于已安装版本的八位数字；构建脚本会验证签名与包名。
 
